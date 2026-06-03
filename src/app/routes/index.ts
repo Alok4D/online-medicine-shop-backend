@@ -1,0 +1,42 @@
+import { Router } from "express";
+import { AuthRoutes } from "../modules/auth/auth.route";
+import { BannerRoutes } from "../modules/banner/banner.route";
+import { BrandRoutes } from "../modules/brand/brand.route";
+import { CartRoutes } from "../modules/cart/cart.route";
+import { CategoryRoutes } from "../modules/category/category.route";
+import { ContactRoutes } from "../modules/contact/contact.route";
+import { CouponRoutes } from "../modules/coupon/coupon.route";
+import { DashboardRoutes } from "../modules/dashboard/dashboard.route";
+import { FaqRoutes } from "../modules/faq/faq.route";
+import { HomeContentRoutes } from "../modules/homeContent/homeContent.route";
+import { OrderRoutes } from "../modules/order/order.route";
+import { ProductRoutes } from "../modules/product/product.route";
+import { ProductBannerRoutes } from "../modules/ProductBanner/productBanner.route";
+import { QuoteRequestRoutes } from "../modules/quoteRequest/quoteRequest.route";
+import { ReviewRoutes } from "../modules/review/review.route";
+import { TestimonialRoutes } from "../modules/testimonial/testimonial.route";
+import { UserRoutes } from "../modules/user/user.route";
+
+import { ShipingRoutes } from "../modules/shiping/shiping.route";
+
+const router = Router();
+router.use("/users", UserRoutes);
+router.use("/auth", AuthRoutes);
+router.use("/categories", CategoryRoutes);
+router.use("/brands", BrandRoutes);
+router.use("/products", ProductRoutes);
+router.use("/carts", CartRoutes);
+router.use("/orders", OrderRoutes);
+router.use("/dashboard", DashboardRoutes);
+router.use("/faqs", FaqRoutes);
+router.use("/banners", BannerRoutes);
+router.use("/product-banners", ProductBannerRoutes);
+router.use("/reviews", ReviewRoutes);
+router.use("/coupon", CouponRoutes);
+router.use("/contact", ContactRoutes);
+router.use("/home-content", HomeContentRoutes);
+router.use("/request", QuoteRequestRoutes);
+router.use("/testimonials", TestimonialRoutes);
+router.use("/shippings", ShipingRoutes);
+
+export default router;
